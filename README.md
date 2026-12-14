@@ -1,59 +1,37 @@
-# 🎨 Graphic Designer CV Format Bangladesh | গ্রাফিক ডিজাইনার সিভি ফরম্যাট
+# Graphic Designer CV Format Bangladesh — গ্রাফিক ডিজাইনার সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-CV%20Format-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+এজেন্সি, প্রিন্টিং হাউস বা সোশ্যাল মিডিয়া টিমে গ্রাফিক ডিজাইনার পদের CV-তে সবচেয়ে গুরুত্বপূর্ণ হলো **portfolio link** আর software skill। এই গাইডে **graphic designer CV format**-এর কাঠামো, নমুনা summary ও টিপস দেওয়া হলো।
 
-**Graphic Designer CV Format Bangladesh** by **Easy CV BD** helps graphic designer job seekers make a professional CV with format guidance, sample summary lines, and tips in Bangla and English.
+👉 **[বিস্তারিত graphic designer CV গাইড পড়ুন](https://easycvbd.com/blog-details.php?slug=graphic-designer-cv-format)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**গ্রাফিক ডিজাইনার সিভি ফরম্যাট** — **Easy CV BD**-এর এই গাইড গ্রাফিক ডিজাইনার চাকরিপ্রার্থীদের পেশাদার CV তৈরিতে ফরম্যাট নির্দেশনা, নমুনা সামারি লাইন ও টিপস বাংলা ও ইংরেজিতে দেয়।
+## CV-তে যা যা থাকবে
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code or full blog article.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড/পুরো ব্লগ আর্টিকেল নেই।
+- **ব্যক্তিগত তথ্য ও portfolio link** — Behance বা নিজের portfolio-র লিংক সবার উপরে
+- **Career objective** — ডিজাইন কাজের জন্য নির্দিষ্ট লক্ষ্য
+- **কাজের অভিজ্ঞতা** — এজেন্সি, প্রিন্টিং, সোশ্যাল মিডিয়া ডিজাইন; ক্লায়েন্ট ও কাজের ধরনসহ
+- **Software skill** — Photoshop, Illustrator, Canva, Figma; দক্ষতার মাত্রাসহ
+- **শিক্ষা ও ডিজাইন প্রশিক্ষণ** — কোর্স ও সার্টিফিকেট
 
-## 🔗 Links / লিংক
+## নমুনা summary
 
-| Page | Link |
-|---|---|
-| 🎨 Live Graphic Designer CV Format Guide | https://easycvbd.com/blog-details.php?slug=graphic-designer-cv-format |
-| 📝 Make Your CV Free | https://easycvbd.com/resume |
-| 📰 All CV Tips Blog | https://easycvbd.com/blog.php |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+> Creative graphic designer skilled in Photoshop, Illustrator, branding, and social media design.
 
-## 📋 CV Sections / সিভির অংশ
+নিজের অভিজ্ঞতার বছর ও বিশেষত্ব যোগ করে বাক্যটি মানিয়ে নিন।
 
-| English | বাংলা |
-|---|---|
-| Personal information and portfolio link | ব্যক্তিগত তথ্য ও পোর্টফোলিও লিংক |
-| Career objective for design work | ডিজাইন কাজের জন্য ক্যারিয়ার উদ্দেশ্য |
-| Work experience: agency, printing, social media design | কাজের অভিজ্ঞতা: এজেন্সি, প্রিন্টিং, সোশ্যাল মিডিয়া ডিজাইন |
-| Software skills: Photoshop, Illustrator, Canva, Figma | সফটওয়্যার দক্ষতা: Photoshop, Illustrator, Canva, Figma |
-| Education and design training | শিক্ষা ও ডিজাইন প্রশিক্ষণ |
+## ভালো designer CV-র টিপস
 
-## ✍️ Sample Summary / নমুনা সামারি
+- সবসময় portfolio বা Behance link দিন — নিয়োগকর্তা কাজ দেখেই সিদ্ধান্ত নেন
+- Software-এর তালিকা দক্ষতার মাত্রাসহ দিন
+- CV-র ডিজাইন পরিষ্কার ও পড়ার উপযোগী রাখুন; অতিরিক্ত রং ও font এড়িয়ে চলুন
 
-| English | বাংলা |
-|---|---|
-| Creative graphic designer skilled in Photoshop, Illustrator, branding, and social media design. | Photoshop, Illustrator, ব্র্যান্ডিং ও সোশ্যাল মিডিয়া ডিজাইনে দক্ষ সৃজনশীল গ্রাফিক ডিজাইনার। |
+## সাধারণ প্রশ্ন
 
-## 💡 CV Tips / সিভি টিপস
+**Portfolio না থাকলে?**
+নিজের সেরা কাজগুলো সাজিয়ে Behance বা Google Drive-এ portfolio তৈরি করে লিংক দিন।
 
-| English | বাংলা |
-|---|---|
-| Always add your portfolio or Behance link. | সবসময় পোর্টফোলিও বা Behance লিংক দিন। |
-| List software with your skill level. | দক্ষতার মাত্রাসহ সফটওয়্যারের তালিকা দিন। |
-| Keep the CV design clean and readable. | CV ডিজাইন পরিষ্কার ও পড়ার উপযোগী রাখুন। |
+**CV তৈরি করব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে template বেছে সাজিয়ে PDF download করুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder — visit the live page above to see the guide. / স্ক্রিনশট প্লেসহোল্ডার — গাইডটি দেখতে উপরের লাইভ পেজে যান।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-graphic designer cv format bangladesh, graphic designer resume bd, designer cv, গ্রাফিক ডিজাইনার সিভি ফরম্যাট, ডিজাইনার সিভি, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, make your CV free on Easy CV BD. / হ্যাঁ, Easy CV BD-তে ফ্রি CV তৈরি করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Where is the full guide? / পুরো গাইড কোথায়? | On the live Easy CV BD blog page above. / উপরের লাইভ Easy CV BD ব্লগ পেজে। |
+*Easy CV BD — graphic designer CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
